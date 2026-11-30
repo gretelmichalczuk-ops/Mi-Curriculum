@@ -18,10 +18,12 @@ A pedido del usuario, todo el trabajo se documenta en dos lugares:
 | 2026-11-30 | Registro de actividades | Se agregó esta sección al README y se actualizó el `HISTORIAL.md` de la carpeta de trabajo, según la nueva convención. |
 | 2026-11-30 | Configuración de Git | Se configuró la identidad global: `user.name = Gretel` y `user.email = gretelmichalczuk@gmail.com`, guardada en `C:\Users\GRETEL\.gitconfig`. |
 | 2026-11-30 | Primer commit | Se confirmó este `README.md` en la rama `main` con el mensaje `Documentar instalacion de Git, clonacion y convencion de registro`. |
+| 2026-11-30 | Datos del currículum | Se incorporó `MI CURRICULUM.txt` con los datos personales de Gretel Michalczuk. |
+| 2026-11-30 | Subida a GitHub | Se subieron todos los datos y commits a `origin/main` (`gretelmichalczuk-ops/Mi-Curriculum`). |
 
 ## Estado actual
 
 - Repositorio local clonado, en la rama `main` y sincronizado con `origin/main`.
 - Contenido inicial: este `README.md`.
 - Identidad de Git configurada (Gretel / gretelmichalczuk@gmail.com).
-- Primer commit local realizado; aún no se subió a GitHub (`push` pendiente).
+- Commits locales subidos a GitHub en la rama `main` (`origin/main`).
