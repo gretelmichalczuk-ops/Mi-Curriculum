@@ -20,6 +20,7 @@ A pedido del usuario, todo el trabajo se documenta en dos lugares:
 | 2026-11-30 | Primer commit | Se confirmó este `README.md` en la rama `main` con el mensaje `Documentar instalacion de Git, clonacion y convencion de registro`. |
 | 2026-11-30 | Datos del currículum | Se incorporó `MI CURRICULUM.txt` con los datos personales de Gretel Michalczuk. |
 | 2026-11-30 | Subida a GitHub | Se subieron todos los datos y commits a `origin/main` (`gretelmichalczuk-ops/Mi-Curriculum`). |
+| 2026-11-30 | Verificación de sincronización | Ante un nuevo pedido de subida se revisó el repo: no había cambios pendientes ni commits por enviar; `git push origin main` respondió `Everything up-to-date`. |
 
 ## Estado actual
 
