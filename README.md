@@ -32,6 +32,8 @@ A pedido del usuario, todo el trabajo se documenta en dos lugares:
 | 2026-12-03 | Catálogo de muebles | Se creó `catalogo-muebles` a partir del flyer de Industrias Ariova: cuatro ambientes, selector de colores, medidas y precios, y consulta por WhatsApp. Probado con Playwright de 280 a 1920 px sin desbordes, con menú móvil y áreas táctiles de 44 px o más. Precios, medidas y WhatsApp quedan como datos de ejemplo; todavía no está publicado. |
 | 2026-12-03 | Ampliación del catálogo de muebles | Se agregó cabecera fija con sombra al hacer scroll, portada grande con un botón principal, catálogo en tarjetas de a tres y preguntas frecuentes en acordeón. Probado con Playwright de 280 a 1920 px, con teclado y sin errores de consola. |
 | 2026-12-03 | Rediseño formal del catálogo de muebles | Se rehízo el estilo de `catalogo-muebles`: marfil, carbón y bronce, tipografía serif, barra superior, portada editorial y tarjetas de bordes finos. Probado con Playwright en 18 anchos, sin desbordes ni errores de consola. |
+| 2026-12-03 | Cambio de marca del catálogo de muebles | El sitio `catalogo-muebles` pasó de «Industrias Ariova» a «LABRANZAS CATAMARCA de Gretel Michalczuk»: título, descripción, cabecera, pie, copyright, monograma y favicon (A → L), `NEGOCIO.marca`, README e HISTORIAL. Probado con Playwright de 280 a 1200 px, sin desbordes ni errores de consola. |
+| 2026-12-03 | Creación del curso 8 | Se creó `C:\IAGenerativa\CLASE 8 IA` con la clase vacía `CLASE 8.36` y su `HISTORIAL.md`; se actualizaron `AGENTS.md` y el `HISTORIAL.md` de la raíz. |
 
 ## Estado actual
 
