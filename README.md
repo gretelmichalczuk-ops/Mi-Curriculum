@@ -21,10 +21,15 @@ A pedido del usuario, todo el trabajo se documenta en dos lugares:
 | 2026-11-30 | Datos del currículum | Se incorporó `MI CURRICULUM.txt` con los datos personales de Gretel Michalczuk. |
 | 2026-11-30 | Subida a GitHub | Se subieron todos los datos y commits a `origin/main` (`gretelmichalczuk-ops/Mi-Curriculum`). |
 | 2026-11-30 | Verificación de sincronización | Ante un nuevo pedido de subida se revisó el repo: no había cambios pendientes ni commits por enviar; `git push origin main` respondió `Everything up-to-date`. |
+| 2026-12-01 | Creación del curso 7 | Se creó `C:\IAGenerativa\CLASE 7 IA` con la clase vacía `CLASE 7.31` y su `HISTORIAL.md`; se actualizaron `AGENTS.md` y el `HISTORIAL.md` de la raíz. |
+| 2026-12-01 | Clonación de `mi-primera-web` | Se clonó `https://github.com/gretelmichalczuk-ops/mi-primera-web.git` en `C:\IAGenerativa\mi-primera-web`. Rama `main` sincronizada con `origin/main`, commit `cb8a723` ("Initial commit"), solo `README.md`. |
+| 2026-12-01 | Sitio de productos regionales | Se creó `index.html`, `css/estilos.css` y `js/app.js` en `mi-primera-web`: catálogo de 12 productos con filtros, buscador, ficha modal y formulario validado. |
+| 2026-12-01 | Subida del sitio a GitHub | Commit `e48c8f9` («Agregar sitio de productos regionales») subido a `origin/main` del repositorio `mi-primera-web`; la rama remota quedó sincronizada. |
+| 2026-12-03 | README actualizado | Se incorporaron al registro las actividades del 01/12/2026 (curso 7, clonación de `mi-primera-web`, sitio de productos regionales y su subida) y se ajustó el estado actual del repositorio. |
 
 ## Estado actual
 
 - Repositorio local clonado, en la rama `main` y sincronizado con `origin/main`.
-- Contenido inicial: este `README.md`.
+- Contenido: este `README.md` (con el registro cronológico de actividades) y `MI CURRICULUM.txt`.
 - Identidad de Git configurada (Gretel / gretelmichalczuk@gmail.com).
 - Commits locales subidos a GitHub en la rama `main` (`origin/main`).
