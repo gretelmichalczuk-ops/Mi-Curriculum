@@ -31,6 +31,7 @@ A pedido del usuario, todo el trabajo se documenta en dos lugares:
 | 2026-12-03 | Diseño responsive del sitio | Se adaptó TODO PARA LA CASA a celular y tablet: grillas de una columna, menú móvil, áreas táctiles de 44 px, anclas debajo de la cabecera y pie sin superposición del botón flotante. Probado con Playwright en 280, 320, 360, 390, 430, 768, 1024 y 681–820 px, sin desbordes y con 0 errores de consola (commit `af44cda`). |
 | 2026-12-03 | Catálogo de muebles | Se creó `catalogo-muebles` a partir del flyer de Industrias Ariova: cuatro ambientes, selector de colores, medidas y precios, y consulta por WhatsApp. Probado con Playwright de 280 a 1920 px sin desbordes, con menú móvil y áreas táctiles de 44 px o más. Precios, medidas y WhatsApp quedan como datos de ejemplo; todavía no está publicado. |
 | 2026-12-03 | Ampliación del catálogo de muebles | Se agregó cabecera fija con sombra al hacer scroll, portada grande con un botón principal, catálogo en tarjetas de a tres y preguntas frecuentes en acordeón. Probado con Playwright de 280 a 1920 px, con teclado y sin errores de consola. |
+| 2026-12-03 | Rediseño formal del catálogo de muebles | Se rehízo el estilo de `catalogo-muebles`: marfil, carbón y bronce, tipografía serif, barra superior, portada editorial y tarjetas de bordes finos. Probado con Playwright en 18 anchos, sin desbordes ni errores de consola. |
 
 ## Estado actual
 
