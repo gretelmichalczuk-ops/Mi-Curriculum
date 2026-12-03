@@ -28,6 +28,7 @@ A pedido del usuario, todo el trabajo se documenta en dos lugares:
 | 2026-12-03 | README actualizado | Se incorporaron al registro las actividades del 01/12/2026 (curso 7, clonación de `mi-primera-web`, sitio de productos regionales y su subida) y se ajustó el estado actual del repositorio. |
 | 2026-12-03 | Sitio TODO PARA LA CASA | Se creó `todo-para-la-casa` con servicios de herrería, pintura, albañilería, cerámicos, plomería y arreglos generales; contacto por WhatsApp y presupuesto rápido. |
 | 2026-12-03 | Repositorio y publicación del sitio | Se creó el repositorio público `todo-para-la-casa` en GitHub y se publicó con Vercel en https://todo-para-la-casa.vercel.app. |
+| 2026-12-03 | Diseño responsive del sitio | Se adaptó TODO PARA LA CASA a celular y tablet: grillas de una columna, menú móvil, áreas táctiles de 44 px, anclas debajo de la cabecera y pie sin superposición del botón flotante. Probado con Playwright en 280, 320, 360, 390, 430, 768, 1024 y 681–820 px, sin desbordes y con 0 errores de consola (commit `af44cda`). |
 
 ## Estado actual
 
