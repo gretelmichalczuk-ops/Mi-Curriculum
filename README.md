@@ -27,6 +27,7 @@ A pedido del usuario, todo el trabajo se documenta en dos lugares:
 | 2026-12-01 | Subida del sitio a GitHub | Commit `e48c8f9` («Agregar sitio de productos regionales») subido a `origin/main` del repositorio `mi-primera-web`; la rama remota quedó sincronizada. |
 | 2026-12-03 | README actualizado | Se incorporaron al registro las actividades del 01/12/2026 (curso 7, clonación de `mi-primera-web`, sitio de productos regionales y su subida) y se ajustó el estado actual del repositorio. |
 | 2026-12-03 | Sitio TODO PARA LA CASA | Se creó `todo-para-la-casa` con servicios de herrería, pintura, albañilería, cerámicos, plomería y arreglos generales; contacto por WhatsApp y presupuesto rápido. |
+| 2026-12-03 | Repositorio y publicación del sitio | Se creó el repositorio público `todo-para-la-casa` en GitHub y se publicó con Vercel en https://todo-para-la-casa.vercel.app. |
 
 ## Estado actual
 
