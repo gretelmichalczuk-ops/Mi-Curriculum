@@ -36,6 +36,7 @@ A pedido del usuario, todo el trabajo se documenta en dos lugares:
 | 2026-12-03 | Creación del curso 8 | Se creó `C:\IAGenerativa\CLASE 8 IA` con la clase vacía `CLASE 8.36` y su `HISTORIAL.md`; se actualizaron `AGENTS.md` y el `HISTORIAL.md` de la raíz. |
 | 2026-12-03 | Repositorios movidos a `CLASE 7 IA` | Las carpetas `Mi-Curriculum`, `mi-primera-web` y `todo-para-la-casa` se movieron desde la raíz de `C:\IAGenerativa` a `C:\IAGenerativa\CLASE 7 IA`; los repositorios Git siguen sincronizados con `origin/main`. |
 | 2026-12-06 | Repositorio ANALISISCENSO | Se creó el repositorio público `ANALISISCENSO` en GitHub (`gretelmichalczuk-ops/ANALISISCENSO`) y se subió el tablero del Censo 2022 de `TP2 IA` (`index.html`, `datos_censo_2022.xlsx`, `README.md`, `HISTORIAL.md`). |
+| 2026-12-06 | Publicación con GitHub Pages | Se activó GitHub Pages sobre la rama `main` del repositorio `ANALISISCENSO`; el tablero quedó en línea en https://gretelmichalczuk-ops.github.io/ANALISISCENSO/ (verificado con HTTP 200). |
 
 ## Estado actual
 
