@@ -37,6 +37,7 @@ A pedido del usuario, todo el trabajo se documenta en dos lugares:
 | 2026-12-03 | Repositorios movidos a `CLASE 7 IA` | Las carpetas `Mi-Curriculum`, `mi-primera-web` y `todo-para-la-casa` se movieron desde la raíz de `C:\IAGenerativa` a `C:\IAGenerativa\CLASE 7 IA`; los repositorios Git siguen sincronizados con `origin/main`. |
 | 2026-12-06 | Repositorio ANALISISCENSO | Se creó el repositorio público `ANALISISCENSO` en GitHub (`gretelmichalczuk-ops/ANALISISCENSO`) y se subió el tablero del Censo 2022 de `TP2 IA` (`index.html`, `datos_censo_2022.xlsx`, `README.md`, `HISTORIAL.md`). |
 | 2026-12-06 | Publicación con GitHub Pages | Se activó GitHub Pages sobre la rama `main` del repositorio `ANALISISCENSO`; el tablero quedó en línea en https://gretelmichalczuk-ops.github.io/ANALISISCENSO/ (verificado con HTTP 200). |
+| 2026-12-14 | Publicación del tablero en Vercel | Se verificó que el proyecto `analisiscenso` (importado desde `gretelmichalczuk-ops/ANALISISCENSO`) tiene un despliegue de producción listo en https://analisiscenso-psi.vercel.app: responde HTTP 200 sin pedir login y renderiza las 11 secciones y los 19 gráficos. Se documentó el enlace en el `README.md` del repositorio. |
 
 ## Estado actual
 
